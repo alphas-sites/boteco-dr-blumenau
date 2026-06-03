@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boteco Dr. Blumenau</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 10%;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#222;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.item{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.avaliacao{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-left:5px solid #ff9800;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Boteco Dr. Blumenau</h1>
+    <p>Restaurante • Bar • Lanches • Porções</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+    <div class="card">
+        <h2>Sobre Nós</h2>
+
+        <p>
+        O Boteco Dr. Blumenau é um dos restaurantes mais conhecidos da região de Indaial.
+        Com ambiente agradável, atendimento rápido e cardápio variado, oferece lanches,
+        porções, carnes, peixes, pizzas e bebidas geladas.
+        </p>
+
+        <br>
+
+        <p>
+        Avaliação média de 4,6 estrelas com mais de 1.000 avaliações no Google.
+        </p>
+    </div>
+</section>
+
+<section id="cardapio">
+
+<h2>Destaques do Cardápio</h2>
+
+<div class="menu">
+
+<div class="item">
+<h3>Alcatra</h3>
+<p>Carnes selecionadas preparadas na hora.</p>
+</div>
+
+<div class="item">
+<h3>Porção de Camarão</h3>
+<p>Uma das opções mais pedidas pelos clientes.</p>
+</div>
+
+<div class="item">
+<h3>Hambúrguer Artesanal</h3>
+<p>Lanches saborosos e preparados com ingredientes de qualidade.</p>
+</div>
+
+<div class="item">
+<h3>Batata Frita</h3>
+<p>Porções para compartilhar com amigos e família.</p>
+</div>
+
+<div class="item">
+<h3>Chopp Gelado</h3>
+<p>Bebidas sempre geladas para acompanhar sua refeição.</p>
+</div>
+
+<div class="item">
+<h3>Rodízio de Pizza</h3>
+<p>Destaque das terças e quartas-feiras.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="avaliacoes">
+
+<h2>O que os clientes dizem</h2>
+
+<div class="avaliacao">
+★★★★★
+<br><br>
+"O rodízio de pizza às terças e quartas é ótimo!"
+</div>
+
+<div class="avaliacao">
+★★★★★
+<br><br>
+"Ótimo atendimento, comida deliciosa e cerveja no ponto."
+</div>
+
+<div class="avaliacao">
+★★★★★
+<br><br>
+"Um dos melhores lanches da cidade, ambiente gostoso e serviço excelente."
+</div>
+
+<div class="avaliacao">
+★★★★★
+<br><br>
+"Ambiente agradável para todos os gostos e atendimento muito cordial."
+</div>
+
+</section>
+
+<section id="contato">
+
+<div class="card">
+
+<h2>Contato</h2>
+
+<p><strong>Endereço:</strong></p>
+<p>Rua Dr. Blumenau, 2507 - Encano, Indaial - SC</p>
+
+<br>
+
+<p><strong>Telefone:</strong></p>
+<p>(47) 99109-6271</p>
+
+<br>
+
+<p><strong>Horário:</strong></p>
+<p>Abre às 17:00</p>
+
+<br>
+
+<iframe
+src="https://maps.google.com/maps?q=Rua%20Dr.%20Blumenau%202507%20Indaial&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="350"
+style="border:0;"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+    <h3>Boteco Dr. Blumenau</h3>
+    <p>Comida boa, ambiente agradável e atendimento de qualidade.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/5547991096271" target="_blank">
+WhatsApp
+</a>
+
+</body>
+</html>
